@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Yatzy</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" type="text/css" href="yatzy.css" />
+    <script type="module" src="yatzyGUI.js"></script>
+
+</head>
+
+<body>
+    <div class="container">
+        <div class="boks">
+            <div id="gameBoard">
+                <div id="navn"></div>
+                <div id="topGrid">
+                    <div id="diceGrid">
+                        <img width="50px" class="dice" src="dicesimages/d1.png" />
+                        <img width="50px" class="dice" src="dicesimages/d1.png" />
+                        <img width="50px" class="dice" src="dicesimages/d1.png" />
+                        <img width="50px" class="dice" src="dicesimages/d1.png" />
+                        <img width="50px" class="dice" src="dicesimages/d1.png" />
+                    </div>
+                    <div id="turnRollRow">
+                        <div id="turnLabel">Turn: </div>
+                        <button type="button" id="rollButton">Roll!</button>
+                    </div>
+                </div>
+
+                <div id="bottom"></div>
+            </div>
+        </div>
+        <div class="boks2">
+            <h1>Konkurrent update</h1>
+            <div id="konkurrent"></div>
+            <div id="konkurrent1"></div>
+        </div>
+
+    </div>
+</body>
+
+</html>

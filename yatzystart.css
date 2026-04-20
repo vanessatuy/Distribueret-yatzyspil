@@ -1,0 +1,64 @@
+#startKnap {
+    color: white;
+    background-color: green;
+    margin-bottom: 10px;
+}
+
+#yatzybillede {
+    width: 200px;
+    height: auto;
+
+}
+
+table {
+    border-collapse: collapse;
+    border: 2px solid black;
+    margin: 6px;
+    padding: 5px;
+}
+
+th {
+    border: 1px solid black;
+    padding: 5px;
+    color: red;
+    margin-top: 0.5px;
+}
+
+td {
+    border: 1px solid black;
+    padding: 5px;
+    color: black;
+}
+
+#aktivespillere {
+    color: green;
+    margin-bottom: 0.5px;
+}
+
+#ikkeaktivespillere {
+    color: green;
+    margin-bottom: 0.5px;
+}
+
+
+h1 {
+    color: green;
+    margin: 10px;
+}
+
+.boks {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+}
+
+.scoreboks {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2px;
+}
+
+
+
